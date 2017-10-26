@@ -23,7 +23,6 @@ phpunit.phar
 public/assets
 public/mix-manifest.json
 
-.env
 .env.*.php
 .env.php
 .sass-cache
@@ -36,3 +35,4 @@ _ide_helper.php
 .phpstorm.meta.php
 *.sqlite
 .rocketeer/
+config.bat
